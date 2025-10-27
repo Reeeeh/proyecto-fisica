@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Hidrostática Interactivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Simulador de Principio de Arquimedes</h1>
+    <div class="container">
+        <div class="controles">
+            <h2>Configuración</h2>
+            <label for="objeto-select">Elige un objeto:</label>
+            <select id="objeto-select"></select>
+
+            <label for="fluido-select">Elige un fluido:</label>
+            <select id="fluido-select"></select>
+
+            <label for="volumen-input">Volumen del objeto (m³):</label>
+            <input type="number" id="volumen-input" value="1" step="0.1" min="0" max="2">
+        </div>
+
+        <div class="simulacion">
+            <h2>Tanque de Simulación</h2>
+            <div id="tanque">
+                <div id="plataforma"></div>
+                <div id="liquido"></div>
+                <div id="objeto">
+                    <div class="objeto-contenido">
+                        <span id="masa-objeto"></span>
+
+                    </div>
+
+                    <div class="fuerza-flecha" id="flecha-empuje">
+                        <span class="fuerza-etiqueta">Empuje</span>
+                    </div>
+                    <div class="fuerza-flecha" id="flecha-peso">
+                        <span class="fuerza-etiqueta">Peso</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="resultados">
+            <h2>Resultados</h2>
+            <p id="resultado-texto">Arrastra el objeto al tanque</p>
+            <p><strong>Peso Real:</strong> <span id="peso-real">--</span> N</p>
+            <p><strong>Fuerza de Empuje:</strong> <span id="fuerza-empuje">--</span> N</p>
+            <p><strong>Peso Aparente (Balanza):</strong> <span id="peso-aparente">--</span> N</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
